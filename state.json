@@ -1,7 +1,9 @@
 {
   "jckangsfw": {
-    "last": 1798348923,
-    "posted": {},
+    "last": 1798494368,
+    "posted": {
+      "two-sum": 1798494368
+    },
     "counts": {
       "concatenation-of-array": 2,
       "shuffle-the-array": 2,
@@ -11,7 +13,7 @@
       "valid-anagram": 1,
       "top-k-frequent-elements": 2,
       "merge-strings-alternately": 1,
-      "two-sum": 1,
+      "two-sum": 2,
       "group-anagrams": 1,
       "product-of-array-except-self": 1
     }
