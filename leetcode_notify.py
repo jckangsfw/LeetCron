@@ -43,10 +43,19 @@ def post_json(url, payload):
     return json.loads(body) if body else None
 
 
-def leetcode(query, variables):
-    result = post_json(
-        "https://leetcode.com/graphql/", {"query": query, "variables": variables}
-    )
+def leetcode(query, variables, attempts=4):
+    payload = {"query": query, "variables": variables}
+    for attempt in range(1, attempts + 1):
+        try:
+            result = post_json("https://leetcode.com/graphql/", payload)
+            break
+        except OSError as error:  # HTTP errors, timeouts, dropped connections
+            code = getattr(error, "code", None)
+            temporary = code is None or code == 429 or code >= 500
+            if attempt == attempts or not temporary:
+                raise RuntimeError(f"LeetCode: {error}") from error
+            print(f"LeetCode: {error}; trying again")
+            time.sleep(3 * attempt)
     if result.get("errors"):
         raise RuntimeError(result["errors"])
     return result["data"]
