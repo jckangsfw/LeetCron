@@ -1,8 +1,10 @@
 {
   "jckangsfw": {
-    "last": 1798494368,
+    "last": 1798496112,
     "posted": {
-      "two-sum": 1798494368
+      "two-sum": 1798494368,
+      "product-of-array-except-self": 1798496080,
+      "group-anagrams": 1798496112
     },
     "counts": {
       "concatenation-of-array": 2,
@@ -14,8 +16,8 @@
       "top-k-frequent-elements": 2,
       "merge-strings-alternately": 1,
       "two-sum": 2,
-      "group-anagrams": 1,
-      "product-of-array-except-self": 1
+      "group-anagrams": 2,
+      "product-of-array-except-self": 2
     }
   },
   "Jay512": {
