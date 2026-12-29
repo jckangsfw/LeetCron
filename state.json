@@ -29,5 +29,31 @@
     "last": 0,
     "posted": {},
     "counts": {}
+  },
+  "lanthaotran310": {
+    "last": 1798507444,
+    "posted": {},
+    "counts": {
+      "maximum-number-of-balloons": 1,
+      "minimum-absolute-difference": 1,
+      "kids-with-the-greatest-number-of-candies": 1,
+      "unique-number-of-occurrences": 1,
+      "split-a-string-in-balanced-strings": 1,
+      "subtract-the-product-and-sum-of-digits-of-an-integer": 1,
+      "element-appearing-more-than-25-in-sorted-array": 1,
+      "find-numbers-with-even-number-of-digits": 1,
+      "replace-elements-with-greatest-element-on-right-side": 1,
+      "find-n-unique-integers-sum-up-to-zero": 1,
+      "decrypt-string-from-alphabet-to-integer-mapping": 1,
+      "decompress-run-length-encoded-list": 1,
+      "convert-integer-to-the-sum-of-two-no-zero-integers": 1,
+      "maximum-69-number": 1,
+      "number-of-strings-that-appear-as-substrings-in-word": 1,
+      "how-many-numbers-are-smaller-than-the-current-number": 1,
+      "traffic-signal-color": 1,
+      "linked-list-cycle": 1,
+      "minimum-lights-to-illuminate-a-road": 1,
+      "hamming-distance": 1
+    }
   }
 }
