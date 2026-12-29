@@ -8,7 +8,7 @@ import urllib.request
 USERS = {
     "jckangsfw": "jc",
     "Jay512": "jay",
-    "bbifromdamoon": "hazen",
+    "lanthaotran310": "hazen",
 }
 
 STATE_FILE = "state.json"
