@@ -32,8 +32,10 @@
     "counts": {}
   },
   "lanthaotran310": {
-    "last": 1798507444,
-    "posted": {},
+    "last": 1798610499,
+    "posted": {
+      "kth-distinct-string-in-an-array": 1798610499
+    },
     "counts": {
       "maximum-number-of-balloons": 1,
       "minimum-absolute-difference": 1,
@@ -54,7 +56,8 @@
       "traffic-signal-color": 1,
       "linked-list-cycle": 1,
       "minimum-lights-to-illuminate-a-road": 1,
-      "hamming-distance": 1
+      "hamming-distance": 1,
+      "kth-distinct-string-in-an-array": 1
     }
   }
 }
