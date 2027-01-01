@@ -1,8 +1,8 @@
 {
   "jckangsfw": {
-    "last": 1798669902,
+    "last": 1798762504,
     "posted": {
-      "valid-palindrome": 1798669902
+      "valid-palindrome": 1798762504
     },
     "counts": {
       "concatenation-of-array": 3,
@@ -16,7 +16,7 @@
       "two-sum": 2,
       "group-anagrams": 2,
       "product-of-array-except-self": 2,
-      "valid-palindrome": 1
+      "valid-palindrome": 2
     }
   },
   "Jay512": {
