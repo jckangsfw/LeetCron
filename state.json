@@ -32,10 +32,9 @@
     "counts": {}
   },
   "lanthaotran310": {
-    "last": 1798690765,
+    "last": 1798845249,
     "posted": {
-      "kth-distinct-string-in-an-array": 1798610499,
-      "find-center-of-star-graph": 1798690765
+      "first-bad-version": 1798845249
     },
     "counts": {
       "maximum-number-of-balloons": 1,
@@ -59,7 +58,8 @@
       "minimum-lights-to-illuminate-a-road": 1,
       "hamming-distance": 1,
       "kth-distinct-string-in-an-array": 1,
-      "find-center-of-star-graph": 1
+      "find-center-of-star-graph": 1,
+      "first-bad-version": 1
     }
   }
 }
