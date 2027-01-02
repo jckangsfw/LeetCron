@@ -12,7 +12,7 @@ USERS = {
 }
 
 STATE_FILE = "state.json"
-DAY = 24 * 60 * 60
+DAY = 12 * 60 * 60
 COLORS = {"Easy": 0x00B8A3, "Medium": 0xFFC01E, "Hard": 0xFF375F}
 USER_AGENT = "Mozilla/5.0 (leetcode-discord-notifier)"
 
